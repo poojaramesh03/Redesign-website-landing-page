@@ -48,3 +48,15 @@ CTA
 Maintained thumb-friendly CTA placement.
 Impact: Better usability on small screens.
 
+
+
+
+
+
+
+## OUTPUT ## 
+
+
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/919128a8-3c5a-4886-a171-0acd95165d56" />
+
